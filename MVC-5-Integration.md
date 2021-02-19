@@ -1,3 +1,5 @@
+*Note* Integration with MVC 5 is no longer supported.
+
 FluentValidation can be configured to work with ASP.NET MVC 5 projects.
 
 To enable MVC integration, you'll need to add a reference to the `FluentValidation.Mvc5` assembly from the appropriate NuGet package:
